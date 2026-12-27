@@ -6,4 +6,4 @@ We characterize dimension-free minimax regret as a function of loss curvature an
 
 Keywords: online convex optimization, linear minimization oracle, membership queries, projection-free learning
 
-[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/the-price-of-oracle-depth-in-online-learning-from-linear-to-strongly-convex-losses.html) | [DOI](https://doi.org/10.5281/zenodo.25617281) | [Archived PDF](main_old_20261222.pdf)
+[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/the-price-of-oracle-depth-in-online-learning-from-linear-to-strongly-convex-losses.html) | [DOI](https://doi.org/10.5281/zenodo.25687807) | [Archived PDF](main_old_20261222.pdf)
