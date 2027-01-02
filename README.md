@@ -6,4 +6,4 @@ Research question: Can parallel linear minimization oracle (LMO) queries replace
 
 Keywords: online convex optimization, linear minimization oracle, membership queries, projection-free learning
 
-[Paper](main.pdf) | [Publication page](https://mltheory.dev/p/the-price-of-oracle-depth-in-online-learning-from-linear-to-strongly-convex-losses.html) | [DOI](https://doi.org/10.5281/zenodo.25687807) | [Archived PDF](main_old_20261222.pdf)
+[Paper](main.pdf) | [Publication page](https://mltheory.dev/p/the-price-of-oracle-depth-in-online-learning-from-linear-to-strongly-convex-losses.html) | [DOI](https://doi.org/10.5281/zenodo.25687807) | [alphaXiv](https://www.alphaxiv.org/abs/2701.oracle-depth-online-learning-curvature) | [Archived PDF](main_old_20261222.pdf)
